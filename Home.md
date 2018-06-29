@@ -10,4 +10,4 @@ CitobsDB repository
 -CitobsUI management interface for CitobsDB
 -Citobs Open311 Widget for an implementation of CitobsDB Open311 interface utilizing user interface (HTML widget)
 
-LICENCE: EUPL 1.2 or higher
+LICENCE: EUPL 1.2 or higher: https://joinup.ec.europa.eu/software/page/eupl 
