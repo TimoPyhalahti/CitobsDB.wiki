@@ -1,9 +1,12 @@
 20180626 timo.pyhalahti@ymparisto.fi
 
 #README & LICENCE: CitobsDB repository
+
 -CitobsDB database and extended Open311 REST interface implementing 
  software
+
 -CitobsUI management interface for CitobsDB
+
 -Citobs Open311 Widget for an implementation of CitobsDB Open311 
  interface utilizing user interface (HTML widget)
 
